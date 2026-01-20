@@ -1,0 +1,32 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.list {
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    gap: 30px;
+}
+
+.list img {
+    object-fit: cover;
+    height: 200px;
+    width: 290px;
+    border-radius: 10px;
+}
+
+.card {
+    text-align: center;
+    height: 200px;
+    width: 290px;
+    font-weight: bold;
+    margin-top: 30px;
+}
+
+p {
+    margin-top: 20px;
+}
